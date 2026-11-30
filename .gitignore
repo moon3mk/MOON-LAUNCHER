@@ -4,3 +4,7 @@ dist/
 build/
 *.backup
 .DS_Store
+*.pem
+admin.token
+licenses.json
+.env

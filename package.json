@@ -17,8 +17,18 @@
       "target": [
         "nsis",
         "portable"
-      ]
-    }
+      ],
+      "requestedExecutionLevel": "requireAdministrator"
+    },
+    "extraResources": [
+      {
+        "from": "client",
+        "to": "client",
+        "filter": [
+          "*.jar"
+        ]
+      }
+    ]
   },
   "allowScripts": {
     "electron@39.8.10": true
